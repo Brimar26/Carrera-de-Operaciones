@@ -288,7 +288,7 @@
         <!-- FASE 1: GARAJE / SELECCIÓN DE CIRCUITO -->
         <div id="escenario-inicio" class="pantalla">
             <h3 class="titulo-carrera">Carrera de Operaciones 🏁</h3>
-            <p class="descripcion">Resuelve las operaciones de forma correcta para inyectar nitro a tu motor. ¡Tienes 30 vueltas para cruzar la bandera de cuadros!</p>
+            <p class="descripcion">Resuelve las operaciones de forma correcta ¡Tienes 30 vueltas!</p>
             
             <div class="menu-operaciones">
                 <button class="btn-circuito" data-op="suma" onclick="iniciarCarrera('suma')">
